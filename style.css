@@ -1,0 +1,17 @@
+.entry-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.entry-row textarea {
+  flex: 1;
+  resize: none;
+  font-size: 0.9em;
+}
+
+.entry-row button {
+  font-size: 0.8em;
+  padding: 0.3em 0.6em;
+}

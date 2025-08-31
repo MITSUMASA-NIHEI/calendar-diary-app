@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>カレンダー日記アプリ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script type="module" src="./diary.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #fff8dc;
+      max-width: 700px;
+      margin: 2em auto;
+      padding: 1em;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1em;
+    }
+    th {
+      background-color: #eee;
+      padding: 0.5em;
+    }
+    td {
+      border: 1px solid #ccc;
+      text-align: center;
+      padding: 0.5em;
+      cursor: pointer;
+    }
+    label {
+      display: block;
+      margin-top: 1em;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 0.5em;
+      margin-top: 0.5em;
+      box-sizing: border-box;
+    }
+    button {
+      margin: 0.5em 0.2em;
+      padding: 0.5em 1em;
+      font-size: 1em;
+    }
+    .entry {
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 1em;
+      margin-top: 1em;
+    }
+    .entry-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+      margin-bottom: 0.5em;
+    }
+    .entry-row textarea {
+      flex: 1;
+      resize: none;
+      font-size: 0.9em;
+    }
+    .entry-row button {
+      font-size: 0.8em;
+      padding: 0.3em 0.6em;
+    }
+  </style>
+</head>
+<body>
+  <h1>カレンダー日記アプリ</h1>
+
+  <div id="calendar-controls" style="text-align:center;">
+    <button id="prev-month">前月</button>
+    <button id="today">当日</button>
+    <button id="next-month">次月</button>
+  </div>
+
+  <div id="calendar"></div>
+
+  <label for="entry-date">選択された日付</label>
+  <input type="date" id="entry-date">
+
+  <label for="entry-content">本文</label>
+  <textarea id="entry-content" rows="4" placeholder="今日の出来事を書いてください"></textarea>
+
+  <button onclick="saveEntry()">保存</button>
+
+  <div id="entry-list"></div>
+  <div id="monthly-list"></div>
+</body>
+</html>
