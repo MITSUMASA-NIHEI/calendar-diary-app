@@ -1,7 +1,7 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
 
-const supabaseUrl = 'https://nmggporaulmizdfndglb.supabase.co';
-const supabaseKey = 'sb_publishable_spTZ1S71Fe7QeMvDWP28SA_x53T1qWk'; // あなたのpublishable key（全部）
+const supabaseUrl = 'https://nmqgporaulmizdfndglb.supabase.co';
+const supabaseKey = 'sb_publishable_spTZ1S71Fe7QeMvDWP28SA_x53T1qWk'; // publishable key（全部）
 const supabase = createClient(supabaseUrl, supabaseKey);
 
 let currentDate = new Date();
@@ -259,4 +259,5 @@ window.addEventListener('DOMContentLoaded', () => {
   window.updateEntry = updateEntry;
 
 });
+
 
