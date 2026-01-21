@@ -1,7 +1,7 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm';
 
-const supabaseUrl = 'https://jnpumpyqozcgzlebklky.supabase.co';
-const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpucHVtcHlxb3pjZ3psZWJrbGt5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYwODE3NjcsImV4cCI6MjA3MTY1Nzc2N30.SnGhOyowJ5nkchP72cgYHRxaq48wC18tSXMCxwYrT_I'; 
+const supabaseUrl = 'const supabaseUrl = 'https://nmggporaulmizdfndglb.supabase.co';
+const supabaseKey = 'sb_publishable_spTZ1S71Fe7QeMvDWP28SA_x53T1qWk'; 
 // ← セキュリティ上、環境変数化を推奨
 const supabase = createClient(supabaseUrl, supabaseKey);
 
@@ -258,4 +258,5 @@ window.addEventListener('DOMContentLoaded', () => {
   window.saveEntry = saveEntry;
   window.deleteEntry = deleteEntry;
   window.updateEntry = updateEntry;
+
 });
